@@ -22,6 +22,7 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
   téléphone Android (essai recommandé). Le code QR de la carte ouvre la réservation dans le Manager pour un membre connecté :
   pas d'écran de scan ni d'enregistrement dédié.
 - Numérisation du carnet papier : comprise dans PilotDuty+ (décision JMG).
+- Paliers de l'app (décision JMG, décembre 2026) : Gratuit sans limite de vols, avec l'enregistrement par GPS ou par balise iBeacon et la liste des vols du carnet ; totaux, rapports et carte des trajets dans PilotDuty+, et compris pour les membres d'une organisation abonnée au Manager. Ne plus écrire de limite de 3 vols par mois, ni qu'un abonnement est demandé pour la balise.
 - Un point incertain ne s'écrit pas : il va dans les questions pour JMG.
 
 ## Vocabulaire
@@ -54,7 +55,7 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
 ### Images du site (accueil, pages App et Manager, boutique)
 
 - Une fiche par image, dans Keystatic (menus « Site · … ») : `site/images/<fiche>.yaml`, fichiers dans `media/site/<fiche>/`.
-  Liste des 33 fiches et de leurs endroits : `CAPTURES.md` du dépôt `pilotduty-site`.
+  Liste des 34 fiches et de leurs endroits : `CAPTURES.md` du dépôt `pilotduty-site`.
 - Le plus simple : sur le site, connecté à Keystatic, cliquer le crayon de l'image. Le site se republie en 2 à 3 minutes.
 - Une fiche vide garde l'image par défaut. Pour revenir à l'image par défaut, vider le champ et enregistrer.
 - Captures : données de démonstration seulement ; barre d'état avec réseau, Wi-Fi et batterie pleins (règles d'Apple).
