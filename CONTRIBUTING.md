@@ -22,7 +22,8 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
   téléphone Android (essai recommandé). Le code QR de la carte ouvre la réservation dans le Manager pour un membre connecté :
   pas d'écran de scan ni d'enregistrement dédié.
 - Numérisation du carnet papier : comprise dans PilotDuty+ (décision JMG).
-- Paliers de l'app (décision JMG, décembre 2026) : Gratuit sans limite de vols, avec l'enregistrement par GPS ou par balise iBeacon et la liste des vols du carnet ; totaux, rapports et carte des trajets dans PilotDuty+, et compris pour les membres d'une organisation abonnée au Manager. Ne plus écrire de limite de 3 vols par mois, ni qu'un abonnement est demandé pour la balise.
+- Paliers de l'app (décision JMG, décembre 2026) : Gratuit sans limite de vols, avec l'enregistrement par GPS, le démarrage du suivi par balise iBeacon et la liste des vols du carnet ; totaux, rapports et carte des trajets dans PilotDuty+, et compris pour les membres d'une organisation abonnée au Manager. Ne plus écrire de limite de 3 vols par mois, ni qu'un abonnement est demandé pour la balise.
+- Balise iBeacon (précision de JMG, 2026-12-02) : la balise détecte seulement la proximité de l'avion ; le suivi GPS démarre alors et détecte les phases du vol. Ne jamais écrire que l'app enregistre « par GPS ou par balise ».
 - Un point incertain ne s'écrit pas : il va dans les questions pour JMG.
 
 ## Vocabulaire
