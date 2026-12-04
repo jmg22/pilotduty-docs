@@ -3,7 +3,7 @@ title: "Automatic flight recording"
 description: "How the app creates your events and flights, what it records, how to set the parking time limit and how to help it work well."
 order: 2
 translationKey: app-automatic-recording
-updated: 2026-12-02
+updated: 2026-12-04
 draft: false
 ---
 
@@ -13,20 +13,22 @@ PilotDuty records your flights without you touching the app. Once your aircraft 
 
 The app automatically creates **events** when you enter or leave a tracked zone. There are three types of events:
 
-- **Flight event.** Created when the app detects that you entered an aircraft's zone. A flight event contains one or more **flights**, with all their details: start of taxi (off-block), takeoff, landing, arrival at parking (on-block), aircraft information, and so on.
+- **Flight event.** Created when the app detects one of your aircraft, through its iBeacon or the configured charging. A flight event contains one or more **flights**, with all their details: start of taxi (off-block), takeoff, landing, arrival at parking (on-block), aircraft information, and so on.
 - **Work event.** With PilotDuty Pro. Created when you enter a work area (iBeacon or GPS zone) and you are not flying.
 - **Rest event.** With PilotDuty Pro. Created when you enter a rest area (iBeacon or GPS zone), usually during your off-duty time.
 
-> Aircraft zones always come first. With duty time turned on, if a flight event starts because you entered an aircraft's zone but you don't fly, the app converts it into a work event.
+> Aircraft always come first. With duty time turned on, if a flight event starts because the app detected an aircraft but you don't fly, the app converts it into a work event.
 
 Every event then waits for your approval on the Dashboard. See [Review and approval](/en/docs/app/review-and-approval).
 
-## Tracked zones
+## What starts flight tracking
 
-The app starts following your activity when your iPhone enters a tracked zone, and stops when it leaves. Aircraft zones come in two kinds:
+The app starts tracking a flight in only two ways, set in the aircraft's profile:
 
-- **An aerodrome.** A zone around the aerodrome, located by GPS.
-- **An aircraft fitted with an iBeacon.** The app knows you are on board when it picks up the beacon. Beacon-triggered recording also works with the free version. See [iBeacon](/en/docs/app/ibeacon).
+- **The aircraft's iBeacon.** The app knows you are on board when it picks up the beacon. See [iBeacon](/en/docs/app/ibeacon).
+- **Charging of an iPad mounted on board.** The app is installed on an iPad that stays in the aircraft. When the aircraft powers up, the iPad starts charging, and the app starts GPS tracking.
+
+Both work with the free version. GPS zones do not detect flights: they are used for duty time, as work or rest areas.
 
 An aircraft without a beacon can also be set up for manual start. See below.
 
@@ -34,11 +36,11 @@ With PilotDuty Pro and duty time turned on, you can also define a work area and 
 
 Your aircraft and aircraft zones are in the Aircraft tab (airplane icon). To add one, see [Adding an aircraft](/en/docs/app/ibeacon).
 
-Only one zone is active at a time. When several apply, an iBeacon comes before GPS, and an aircraft zone comes before a work area, which comes before a rest area. These zones require location set to “Always”.
+Only one detection is active at a time. An aircraft comes before a work area, which comes before a rest area. Between two work or rest areas, an iBeacon comes before GPS. Detection requires location set to “Always”.
 
 ## The steps recorded
 
-In an aircraft's zone, the app follows your GPS speed and notes four times:
+Once tracking has started, the app follows GPS speed and notes four times:
 
 1. start of taxi (off-block);
 2. takeoff;
@@ -84,7 +86,7 @@ The welcome flow sets this limit to 30 seconds.
 - For **training circuits** or **touch-and-go exercises**, increase the limit, for example to 60 seconds.
 - For **commercial operations**, keep the default, for example 30 seconds, to separate flights clearly.
 
-> With PilotDuty Pro: this setting only applies to flights detected in aircraft zones. It does not affect work or rest area events.
+> With PilotDuty Pro: this setting only applies to flights. It does not affect work or rest area events.
 
 The parking time limit gives you control over how flights are logged during short stops. Adjust it to your flying to reduce manual corrections in your logbook.
 

@@ -24,6 +24,8 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
 - Numérisation du carnet papier : comprise dans PilotDuty+ (décision JMG).
 - Paliers de l'app (décision JMG, décembre 2026) : Gratuit sans limite de vols, avec l'enregistrement par GPS, le démarrage du suivi par balise iBeacon et la liste des vols du carnet ; totaux, rapports et carte des trajets dans PilotDuty+, et compris pour les membres d'une organisation abonnée au Manager. Ne plus écrire de limite de 3 vols par mois, ni qu'un abonnement est demandé pour la balise.
 - Balise iBeacon (précision de JMG, 2026-12-02) : la balise détecte seulement la proximité de l'avion ; le suivi GPS démarre alors et détecte les phases du vol. Ne jamais écrire que l'app enregistre « par GPS ou par balise ».
+- Détection d'un vol (JMG, 2026-12-04) : le suivi d'un vol démarre seulement par la balise iBeacon de l'avion ou par une recharge configurée (iPad à bord qui charge au démarrage de l'avion), les deux réglées dans la fiche de l'avion et offertes dans la version gratuite. Les zones GPS servent au temps de service (travail, repos), jamais à détecter un vol. Ne jamais écrire qu'un aérodrome ou une « zone » démarre le suivi d'un vol.
+- Étapes du vol (JMG, 2026-12-04) : « départ, décollage, atterrissage, arrivée », jamais « hors cales / sur cales » ; « temps de vol » = flight time, « temps dans les airs » = air time.
 - Un point incertain ne s'écrit pas : il va dans les questions pour JMG.
 
 ## Vocabulaire

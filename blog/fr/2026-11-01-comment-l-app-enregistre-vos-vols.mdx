@@ -1,6 +1,6 @@
 ---
 title: "Comment l'app enregistre vos vols toute seule"
-description: "Zones suivies, vitesse GPS, balise iBeacon, score de confiance et approbation : ce qui se passe entre le moment où vous montez à bord et celui où le vol entre au carnet."
+description: "Balise iBeacon, vitesse GPS, score de confiance et approbation : ce qui se passe entre le moment où vous montez à bord et celui où le vol entre au carnet."
 date: 2026-11-01
 author: "L'équipe PilotDuty"
 translationKey: blog-automatic-recording
@@ -9,15 +9,15 @@ draft: false
 
 Remplir un carnet de vol, c'est recopier des heures que l'iPhone dans votre poche a déjà vues passer. L'app PilotDuty part de cette idée : elle relève les étapes du vol pendant que vous pilotez, et vous n'avez plus qu'à relire et approuver.
 
-## Tout commence par une zone
+## Tout commence par l'avion
 
-L'app ne suit pas tous vos déplacements. Elle surveille les zones que vous avez choisies : un aérodrome, ou un avion équipé d'une balise iBeacon. Quand l'iPhone entre dans une de ces zones, le suivi démarre. Quand il en sort, le suivi s'arrête.
+L'app ne suit pas tous vos déplacements. Le suivi d'un vol démarre de deux façons seulement : quand l'iPhone capte la balise iBeacon de l'avion, ou quand l'iPad installé à bord se met à charger au démarrage de l'avion.
 
 Avec une balise à bord, l'app sait dans quel avion vous êtes. Elle vérifie aussi que la balise est bien présente avant d'accepter un décollage : un trajet en voiture le long de la piste ne devient pas un vol.
 
 ## La vitesse raconte le vol
 
-Dans une zone, l'app suit la vitesse GPS de l'iPhone, lissée sur plusieurs mesures, et le mouvement détecté par l'iPhone. Quand l'avion se met à rouler, c'est l'heure hors cales. Quand la vitesse dépasse un seuil calé sur la vitesse de décollage de votre avion, c'est le décollage. Le passage sous un seuil plus bas marque l'atterrissage, puis l'arrêt donne l'heure sur cales.
+Une fois le suivi démarré, l'app suit la vitesse GPS, lissée sur plusieurs mesures, et le mouvement détecté par l'appareil. Quand l'avion se met à rouler, c'est l'heure de départ. Quand la vitesse dépasse un seuil calé sur la vitesse de décollage de votre avion, c'est le décollage. Le passage sous un seuil plus bas marque l'atterrissage, puis l'arrêt donne l'heure d'arrivée. De ces heures, l'app calcule votre temps de vol et votre temps dans les airs.
 
 Tout cela se fait sans réseau : le vol est gardé sur l'iPhone.
 
@@ -33,4 +33,4 @@ Le vol détecté arrive en brouillon dans le tableau de bord. Vous le relisez, v
 
 ## Pour commencer
 
-L'app est gratuite, sans limite de vols. Le guide [Enregistrement automatique](/fr/docs/app/enregistrement-automatique) explique comment configurer vos zones, et le guide [Balise iBeacon](/fr/docs/app/balise-ibeacon) comment installer une balise.
+L'app est gratuite, sans limite de vols. Le guide [Enregistrement automatique](/fr/docs/app/enregistrement-automatique) explique comment configurer vos avions, et le guide [Balise iBeacon](/fr/docs/app/balise-ibeacon) comment installer une balise.

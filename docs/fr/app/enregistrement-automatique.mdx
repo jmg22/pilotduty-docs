@@ -3,7 +3,7 @@ title: "Enregistrement automatique des vols"
 description: "Comment l'app crée vos événements et vos vols, ce qu'elle enregistre, comment régler le délai de stationnement et comment l'aider à bien fonctionner."
 order: 2
 translationKey: app-automatic-recording
-updated: 2026-12-02
+updated: 2026-12-04
 draft: false
 ---
 
@@ -13,20 +13,22 @@ PilotDuty enregistre vos vols sans que vous ayez à toucher l'app. Une fois vos 
 
 L'app crée d'elle-même des **événements** quand vous entrez dans une zone suivie ou en sortez. Il existe trois types d'événements :
 
-- **Événement de vol.** Il est créé quand l'app détecte votre entrée dans la zone d'un avion. Un événement de vol contient un ou plusieurs **vols**, avec tous leurs détails : début du roulage (off-block), décollage, atterrissage, arrivée au stationnement (on-block), informations sur l'avion, etc.
+- **Événement de vol.** Il est créé quand l'app détecte un de vos avions, par sa balise iBeacon ou par la recharge configurée. Un événement de vol contient un ou plusieurs **vols**, avec tous leurs détails : début du roulage (off-block), décollage, atterrissage, arrivée au stationnement (on-block), informations sur l'avion, etc.
 - **Événement de travail.** Avec PilotDuty Pro. Il est créé quand vous entrez dans une zone de travail (balise iBeacon ou zone GPS) et que vous ne volez pas.
 - **Événement de repos.** Avec PilotDuty Pro. Il est créé quand vous entrez dans une zone de repos (balise iBeacon ou zone GPS), en général pendant vos périodes hors service.
 
-> Les zones d'avion passent toujours en premier. Avec le temps de service activé, si un événement de vol démarre parce que vous êtes entré dans la zone d'un avion, mais que vous ne volez pas, l'app le convertit en événement de travail.
+> Les avions passent toujours en premier. Avec le temps de service activé, si un événement de vol démarre parce que l'app a détecté un avion, mais que vous ne volez pas, l'app le convertit en événement de travail.
 
 Tous les événements attendent ensuite votre approbation dans le tableau de bord. Voir [Relecture et approbation](/fr/docs/app/relecture-et-approbation).
 
-## Les zones suivies
+## Ce qui démarre le suivi d'un vol
 
-L'app commence à suivre votre activité quand votre iPhone entre dans une zone suivie, et s'arrête quand il en sort. Les zones d'avion sont de deux sortes :
+L'app démarre le suivi d'un vol de deux façons seulement, réglées dans la fiche de l'avion :
 
-- **Un aérodrome.** Une zone autour de l'aérodrome, repérée par le GPS.
-- **Un avion équipé d'une balise iBeacon.** L'app sait que vous êtes à bord quand elle capte la balise. Le déclenchement par balise fonctionne aussi avec la version gratuite. Voir [Balise iBeacon](/fr/docs/app/balise-ibeacon).
+- **La balise iBeacon de l'avion.** L'app sait que vous êtes à bord quand elle capte la balise. Voir [Balise iBeacon](/fr/docs/app/balise-ibeacon).
+- **La recharge d'un iPad installé à bord.** L'app est installée sur un iPad qui reste dans l'avion. Quand l'avion démarre, l'iPad se met à charger, et l'app démarre le suivi GPS.
+
+Les deux fonctionnent avec la version gratuite. Les zones GPS ne servent pas à détecter un vol : elles servent au temps de service, comme zones de travail ou de repos.
 
 Un avion sans balise peut aussi être configuré en démarrage manuel. Voir plus bas.
 
@@ -34,11 +36,11 @@ Avec PilotDuty Pro et le temps de service activé, vous pouvez aussi définir un
 
 Vos avions et vos zones d'avion se trouvent dans l'onglet des aéronefs (icône d'avion). Pour en ajouter un, voir [Ajouter un avion](/fr/docs/app/balise-ibeacon).
 
-Une seule zone est active à la fois. Quand plusieurs s'appliquent, une balise iBeacon passe avant le GPS, et une zone d'avion passe avant une zone de travail, qui passe avant une zone de repos. Ces zones demandent la localisation sur « Toujours ».
+Une seule détection est active à la fois. Un avion passe avant une zone de travail, qui passe avant une zone de repos. Entre deux zones de travail ou de repos, une balise iBeacon passe avant le GPS. La détection demande la localisation sur « Toujours ».
 
 ## Les étapes enregistrées
 
-Dans la zone d'un avion, l'app suit votre vitesse GPS et note quatre heures :
+Une fois le suivi démarré, l'app suit la vitesse GPS et note quatre heures :
 
 1. le début du roulage (off-block) ;
 2. le décollage ;
@@ -84,7 +86,7 @@ Le parcours d'accueil règle ce délai à 30 secondes.
 - Pour les **tours de piste** ou les **posés-décollés**, augmentez le délai, par exemple à 60 secondes.
 - Pour le **transport commercial**, gardez la valeur par défaut, par exemple 30 secondes, pour bien séparer les vols.
 
-> Avec PilotDuty Pro : ce réglage ne s'applique qu'aux vols détectés dans les zones d'avion. Il n'a pas d'effet sur les événements des zones de travail ou de repos.
+> Avec PilotDuty Pro : ce réglage ne s'applique qu'aux vols. Il n'a pas d'effet sur les événements des zones de travail ou de repos.
 
 Le délai de stationnement vous donne la main sur la façon dont les vols sont enregistrés lors des arrêts brefs. Adaptez-le à votre activité pour avoir moins de corrections à faire dans votre carnet.
 
