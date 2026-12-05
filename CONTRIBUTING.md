@@ -13,7 +13,6 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
   - qu'une signature électronique est « conforme », « certifiée » ou « approuvée » par une autorité ;
   - qu'il existe un essai gratuit, un rabais, PayPal, un « premier utilisateur gratuit » ou un « support prioritaire » ;
   - que l'app permet de réserver (elle n'a aucune fonction de réservation) ;
-  - que le Manager fait un calcul réglementaire du temps de service (repères indicatifs 702 et 703 seulement) ;
   - la récupération d'un vol après l'arrêt forcé de l'app (pas encore livrée) ;
   - Google Agenda par connexion (seuls les liens iCal sont acceptés), la connexion par lien ou par SMS, la double authentification.
 - Exception confirmée par JMG : la confirmation « safe » du suivi de vol est active.
@@ -25,6 +24,7 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
 - Paliers de l'app (décision JMG, décembre 2026) : Gratuit sans limite de vols, avec l'enregistrement par GPS, le démarrage du suivi par balise iBeacon et la liste des vols du carnet ; totaux, rapports et carte des trajets dans PilotDuty+, et compris pour les membres d'une organisation abonnée au Manager. Ne plus écrire de limite de 3 vols par mois, ni qu'un abonnement est demandé pour la balise.
 - Balise iBeacon (précision de JMG, 2026-12-02) : la balise détecte seulement la proximité de l'avion ; le suivi GPS démarre alors et détecte les phases du vol. Ne jamais écrire que l'app enregistre « par GPS ou par balise ».
 - Détection d'un vol (JMG, 2026-12-04) : le suivi d'un vol démarre seulement par la balise iBeacon de l'avion ou par une recharge configurée (iPad à bord qui charge au démarrage de l'avion), les deux réglées dans la fiche de l'avion et offertes dans la version gratuite. Les zones GPS servent au temps de service (travail, repos), jamais à détecter un vol. Ne jamais écrire qu'un aérodrome ou une « zone » démarre le suivi d'un vol.
+- Temps de service (JMG, 2026-12-04) : le Manager et l'app font le même calcul réglementaire (bibliothèque duty-core) : RAC 702 et 703 à 705, FAA Part 135 (sous-partie F) et Part 117, EASA (sous-parties FTL et Q), avec rapports PDF pour les autorités. Ne plus écrire « repères indicatifs ». Les absences ne se bloquent pas d'elles-mêmes au calendrier.
 - Étapes du vol (JMG, 2026-12-04) : « départ, décollage, atterrissage, arrivée », jamais « hors cales / sur cales » ; « temps de vol » = flight time, « temps dans les airs » = air time.
 - Un point incertain ne s'écrit pas : il va dans les questions pour JMG.
 
