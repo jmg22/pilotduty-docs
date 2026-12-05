@@ -1,6 +1,6 @@
 ---
 title: "Abonnement"
-description: "Les forfaits Growth et Unlimited, la souscription, l'abonnement actif, les sièges, le portail client Stripe et les abonnements pilote."
+description: "Le prix selon le nombre de membres, les paliers, le rabais de l'organisation, la souscription, le portail client Stripe et les abonnements pilote."
 order: 14
 translationKey: mgr-subscription
 updated: 2026-12-04
@@ -9,19 +9,21 @@ draft: false
 
 L'abonnement de l'organisation ouvre le Manager à tous ses membres. PilotDuty Manager confie les abonnements à Stripe, qui traite les paiements de façon sécurisée. Toutes les opérations d'abonnement et de facturation se trouvent dans Paramètres › « Abonnement » (« Subscription »).
 
-## Growth ou Unlimited
+## Un prix selon le nombre de membres
 
-Si aucun abonnement n'est actif, la page « Abonnement » présente les deux forfaits :
+Le prix de l'abonnement suit le nombre total de membres de l'organisation, premier membre compris. Personnel, pilotes, instructeurs, répartiteurs, élèves, locataires : chaque membre compte pour choisir le palier.
 
-- **Growth** : le montant suit le nombre de membres de l'organisation.
-- **Unlimited** : un montant fixe, pour un nombre illimité de membres.
+- **De 1 à 25 membres** : un prix par membre et par mois. Le premier membre est gratuit.
+- **À partir de 26 membres** : des paliers à prix fixe, selon le nombre de membres.
+- **Au-delà du dernier palier** : un prix sur mesure.
 
-Les deux forfaits ont exactement les mêmes fonctions, dont le temps de service, le suivi de vol, la gestion de la maintenance des aéronefs et un nombre illimité d'événements pour chaque membre. Seul le mode de calcul du montant change.
+Tous les paliers ont exactement les mêmes fonctions, dont le temps de service, le suivi de vol, la gestion de la maintenance des aéronefs et un nombre illimité d'événements pour chaque membre. Seul le montant change.
 
-- Choisissez **Growth** si vous êtes une petite organisation qui démarre.
-- Choisissez **Unlimited** si votre équipe est nombreuse ou grandit : le montant ne bouge plus quand vous ajoutez des membres.
+L'abonnement se prend au mois ou à l'année ; l'annuel vaut 10 fois le mensuel. Les prix, en dollars américains, et le calculateur sont sur la page [Tarifs](/fr/tarifs).
 
-Les deux se prennent au mois ou à l'année. Pour les prix, consultez la page [Tarifs](/fr/tarifs).
+## Le rabais de l'organisation
+
+Pour chaque membre qui a son propre abonnement actif à l'app PilotDuty (PilotDuty+ ou Pro, premier membre compris), l'organisation reçoit un rabais par mois, ou par an en annuel. En annuel, il s'applique dès la première facture, selon les membres abonnés ce jour-là, puis le compte est refait à chaque renouvellement. Le rabais ne dépasse jamais le prix du palier : le coût n'est jamais négatif, et le surplus ne donne aucun crédit.
 
 ## Une organisation d'un seul membre
 
@@ -37,7 +39,7 @@ Tout membre voit la page « Abonnement ». Seul le Responsable des opérations s
 2. En haut de la page, choisissez la périodicité avec le sélecteur « Mensuel » / « Annuel » (« Monthly » / « Yearly ») :
    - **Mensuel** : vous payez chaque mois, ce qui laisse plus de souplesse ;
    - **Annuel** : vous payez une fois par année.
-3. Sous le forfait voulu, cliquez « Paiement » (« Checkout ») pour commencer la souscription.
+3. Cliquez « Paiement » (« Checkout ») pour commencer la souscription.
 4. Une fenêtre de paiement Stripe sécurisée s'ouvre. Saisissez votre courriel, les informations de votre carte de crédit, puis votre pays et votre code postal de facturation. Cliquez « S'abonner » (« Subscribe ») pour confirmer votre forfait.
 5. Une fois le paiement traité, l'écran « Terminé ! Vous êtes prêt. » (« Done! You're all set. ») confirme la souscription. Un courriel de confirmation part à l'adresse saisie au paiement. Cliquez « Accéder à l'application » (« Proceed to App ») pour revenir dans PilotDuty Manager.
 
@@ -47,9 +49,11 @@ Tout membre voit la page « Abonnement ». Seul le Responsable des opérations s
 
 Après la souscription, l'onglet « Abonnement » affiche une carte avec votre forfait, son état, le prix et la date de renouvellement ou d'annulation. Le prix affiché est le prix unitaire, pas le total facturé. Sous la carte, « Accéder au Portail client » (« Go to Customer Portal ») ouvre le portail client pour gérer la facturation.
 
-## Sièges du forfait Growth
+## Quand l'organisation grandit
 
-Au forfait Growth, la quantité facturée suit le nombre de membres. Elle augmente quand un invité accepte son invitation et baisse quand vous retirez un membre depuis la gestion des membres : voir [Membres et rôles](/fr/docs/manager/membres-et-roles). Les invitations en attente ne comptent pas.
+De 1 à 25 membres, la quantité facturée suit le nombre de membres. Elle augmente quand un invité accepte son invitation et baisse quand vous retirez un membre depuis la gestion des membres : voir [Membres et rôles](/fr/docs/manager/membres-et-roles). Les invitations en attente ne comptent pas.
+
+Les paliers à prix fixe tolèrent 10 % de membres de plus que leur limite, arrondi vers le bas. Dès le premier membre au-delà de la limite du palier, la personne qui gère l'abonnement reçoit un avis lui demandant de passer au palier suivant. Une fois la marge dépassée, les invitations sont bloquées jusqu'au changement de palier. Au renouvellement, si l'organisation dépasse encore sa capacité, elle passe au palier suivant, après un avertissement. Si des membres partent, l'organisation garde son palier : seule la personne qui gère l'abonnement peut la faire redescendre.
 
 ## Le portail client Stripe
 
@@ -57,10 +61,10 @@ Au forfait Growth, la quantité facturée suit le nombre de membres. Elle augmen
 
 - mettre à jour votre moyen de paiement ;
 - consulter ou télécharger vos factures ;
-- annuler votre abonnement ou changer de forfait ;
+- annuler votre abonnement ou changer de palier ;
 - ajouter une carte de secours.
 
-Les changements faits dans le portail remontent seuls dans votre compte PilotDuty. Le Manager lui-même n'a pas de bouton pour changer de forfait : passez par le portail. Quand l'abonnement a pris fin, le bouton du portail disparaît : gardez une copie de vos factures.
+Les changements faits dans le portail remontent seuls dans votre compte PilotDuty. Le Manager lui-même n'a pas de bouton pour changer de palier : passez par le portail. Quand l'abonnement a pris fin, le bouton du portail disparaît : gardez une copie de vos factures.
 
 ## États et paiement en retard
 
@@ -75,7 +79,8 @@ Un courriel est envoyé à la souscription, aux changements de forfait, à l'ann
 PilotDuty+ et PilotDuty Pro sont des abonnements personnels, achetés dans l'app iPhone sur l'App Store. Ils ne se confondent pas avec l'abonnement de l'organisation :
 
 - l'abonnement de l'organisation ne donne ni PilotDuty+ ni PilotDuty Pro ;
-- un abonnement pilote ne paie pas l'organisation.
+- un abonnement pilote ne paie pas l'organisation, mais il lui donne un rabais (voir plus haut) ;
+- tant que l'organisation paie au moins une place, ses membres achètent PilotDuty+ et PilotDuty Pro au prix affilié, dans l'app. La balise iBeacon n'est pas offerte au prix affilié.
 
 Dans le Manager, un abonnement personnel ouvre l'import de carnet (PilotDuty+ ou Pro) et la « Synchronisation calendrier airline » (Pro). Le Manager ne les vend pas : « Les abonnements se gèrent depuis l'app iOS PilotDuty. » L'abonnement de l'organisation a aussi des effets dans l'app : voir [Avec l'app iPhone](/fr/docs/manager/avec-l-app-iphone).
 
@@ -85,6 +90,6 @@ L'entrée « Feedback » du menu permet de « Signaler un bug » ou de « Suggé
 
 ## À savoir
 
-- Growth et Unlimited ont les mêmes fonctions : seul le mode de calcul du montant change.
+- Tous les paliers ont les mêmes fonctions : seul le montant change, selon le nombre de membres.
 - Le paiement de l'abonnement passe par Stripe, et sa gestion par le portail client Stripe, réservé au Responsable des opérations.
 - Un paiement en retard bloque aussitôt les pages pour tous les membres.

@@ -32,7 +32,7 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
 
 - **Organisation** est le mot général. « École de pilotage » (« flight school ») est permis seulement dans la liste des types d'organisations (location d'avions, taxi aérien et nolisement, travail aérien, vols touristiques, aéroclubs, groupes de propriétaires, écoles de pilotage), jamais seul : PilotDuty n'est pas un produit pour les écoles seulement (JMG, 4 décembre 2026).
 - L'app et le Manager partagent la même base : écrire « même base », « remonte », jamais « synchronisation ».
-- Forfaits pilote : Gratuit, PilotDuty+, PilotDuty Pro (App Store). Forfaits d'organisation : Growth, Unlimited (Stripe). Les deux familles sont distinctes.
+- Forfaits pilote : Gratuit, PilotDuty+, PilotDuty Pro (App Store). Abonnement d'organisation au Manager (Stripe) : prix selon le nombre de membres, par membre jusqu'à 25 membres (le premier gratuit), puis paliers à prix fixe, sur mesure au-delà ; rabais par membre abonné à l'app ; prix affilié de l'app pour les membres d'une organisation qui paie au moins une place. Les forfaits « Growth » et « Unlimited » n'existent plus : ne plus les nommer (JMG, 4 décembre 2026). Les deux familles restent distinctes.
 - Prix : en dollars américains, seulement sur la page Tarifs du site.
 - Slogan « Because Time Matters » : toujours en anglais.
 

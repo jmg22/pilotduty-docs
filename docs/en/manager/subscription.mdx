@@ -1,6 +1,6 @@
 ---
 title: "Subscription"
-description: "The Growth and Unlimited plans, subscribing, the active subscription, seats, the Stripe customer portal and pilot subscriptions."
+description: "The price by number of members, the tiers, the organization's rebate, subscribing, the Stripe customer portal and pilot subscriptions."
 order: 14
 translationKey: mgr-subscription
 updated: 2026-12-04
@@ -9,19 +9,21 @@ draft: false
 
 The organization's subscription opens the Manager to all its members. PilotDuty Manager uses Stripe to handle subscriptions, and Stripe processes payments securely. All subscription and billing operations are under Settings › “Subscription”.
 
-## Growth or Unlimited
+## A price by number of members
 
-If no subscription is active, the “Subscription” page shows the two plans:
+The subscription price follows the organization's total number of members, the first one included. Staff, pilots, instructors, dispatchers, students, renters: every member counts to pick the tier.
 
-- **Growth**: the amount follows the number of members in the organization.
-- **Unlimited**: a flat amount, for an unlimited number of members.
+- **1 to 25 members**: a price per member per month. The first member is free.
+- **From 26 members**: fixed-price tiers, based on the number of members.
+- **Beyond the last tier**: custom pricing.
 
-Both plans have exactly the same features, including duty time, flight following, aircraft maintenance management and unlimited events for each member. Only the way the amount is calculated differs.
+Every tier has exactly the same features, including duty time, flight following, aircraft maintenance management and unlimited events for each member. Only the amount changes.
 
-- Choose **Growth** if you are a small organization just getting started.
-- Choose **Unlimited** if your team is large or growing: the amount no longer changes when you add members.
+The subscription is available monthly or yearly; yearly is 10 times monthly. Prices, in US dollars, and the calculator are on the [Pricing](/en/pricing) page.
 
-Both are available monthly or yearly. For prices, see the [Pricing](/en/pricing) page.
+## The organization's rebate
+
+For each member who has their own active PilotDuty app subscription (PilotDuty+ or Pro, the first member included), the organization gets a rebate per month, or per year on annual billing. On annual billing, it applies from the first invoice, based on the members subscribed that day, and the count is redone at each renewal. The rebate never exceeds the tier price: the cost is never negative, and any surplus gives no credit.
 
 ## A one-member organization
 
@@ -37,7 +39,7 @@ Every member can see the subscription page. Only the Operations Manager can subs
 2. At the top of the page, choose the billing period with the “Monthly” / “Yearly” toggle:
    - **Monthly**: you pay every month, for more flexibility;
    - **Yearly**: you pay once a year.
-3. Under the plan you want, click “Checkout” to begin the subscription process.
+3. Click “Checkout” to begin the subscription process.
 4. A secure Stripe payment window opens. Enter your email, your credit card details, then your billing country and postal code. Click “Subscribe” to confirm your plan.
 5. Once the payment is processed, the “Done! You're all set.” screen confirms your subscription. A confirmation email goes to the address entered at checkout. Click “Proceed to App” to return to PilotDuty Manager.
 
@@ -47,9 +49,11 @@ Every member can see the subscription page. Only the Operations Manager can subs
 
 After subscribing, the “Subscription” tab shows a card with your plan, its status, the price and the renewal or cancellation date. The price shown is the unit price, not the total billed. Under the card, “Go to Customer Portal” opens the customer portal to manage billing.
 
-## Growth plan seats
+## When the organization grows
 
-On the Growth plan, the billed quantity follows the number of members. It goes up when an invitee accepts their invitation and goes down when you remove a member from member management: see [Members and roles](/en/docs/manager/members-and-roles). Pending invitations do not count.
+From 1 to 25 members, the billed quantity follows the number of members. It goes up when an invitee accepts their invitation and goes down when you remove a member from member management: see [Members and roles](/en/docs/manager/members-and-roles). Pending invitations do not count.
+
+Fixed-price tiers tolerate 10% more members than their limit, rounded down. From the first member beyond the tier's limit, the person who manages the subscription gets a notice asking them to move to the next tier. Once the margin is exceeded, invitations are blocked until the tier is changed. At renewal, if the organization still exceeds its capacity, it moves to the next tier, after a warning. If members leave, the organization keeps its tier: only the person who manages the subscription can move it back down.
 
 ## The Stripe customer portal
 
@@ -57,10 +61,10 @@ The customer portal button takes you to your organization's Stripe portal. That 
 
 - update your payment method;
 - view or download invoices;
-- cancel or change your subscription plan;
+- cancel your subscription or change its tier;
 - add a backup card.
 
-Changes made in the portal come back to your PilotDuty account on their own. The Manager itself has no button to switch plans: use the portal. Once the subscription has ended, the portal button disappears: keep a copy of your invoices.
+Changes made in the portal come back to your PilotDuty account on their own. The Manager itself has no button to change tiers: use the portal. Once the subscription has ended, the portal button disappears: keep a copy of your invoices.
 
 ## Statuses and late payment
 
@@ -75,7 +79,8 @@ An email is sent when the organization subscribes, changes plans, cancels or rea
 PilotDuty+ and PilotDuty Pro are personal subscriptions, purchased in the iPhone app through the App Store. They are separate from the organization's subscription:
 
 - the organization's subscription does not include PilotDuty+ or PilotDuty Pro;
-- a pilot subscription does not pay for the organization.
+- a pilot subscription does not pay for the organization, but it gives it a rebate (see above);
+- as long as the organization pays for at least one seat, its members buy PilotDuty+ and PilotDuty Pro at the affiliate price, in the app. The iBeacon isn't included at the affiliate price.
 
 In the Manager, a personal subscription unlocks logbook import (PilotDuty+ or Pro) and airline calendar sync (Pro). The Manager does not sell them: they are managed from the PilotDuty iOS app. The organization's subscription also has effects in the app: see [With the iPhone app](/en/docs/manager/with-the-iphone-app).
 
@@ -85,6 +90,6 @@ The “Feedback” menu entry lets you report a bug or suggest a feature, with a
 
 ## Good to know
 
-- Growth and Unlimited have the same features: only the way the amount is calculated differs.
+- Every tier has the same features: only the amount changes, based on the number of members.
 - The subscription is paid through Stripe and managed through the Stripe customer portal, which only the Operations Manager can open.
 - A late payment immediately blocks the pages for all members.
