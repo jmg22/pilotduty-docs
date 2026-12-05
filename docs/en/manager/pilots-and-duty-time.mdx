@@ -1,13 +1,13 @@
 ---
 title: "Pilots and duty time"
-description: "Pilot profile, medical and competencies, logbook, creating events and flights, flight statistics and duty time benchmarks."
+description: "Pilot profile, medical and competencies, logbook, creating events and flights, flight statistics and duty time."
 order: 10
 translationKey: mgr-pilots
-updated: 2026-11-01
+updated: 2026-12-04
 draft: false
 ---
 
-The Pilots module holds each member's file: medical, competencies, logbook, statistics and duty time benchmarks.
+The Pilots module holds each member's file: medical, competencies, logbook, statistics and duty time.
 
 ## Who can do it
 
@@ -129,11 +129,11 @@ For a single flight, adding a flight from the flights tab asks for a fleet aircr
 
 On the flights tab, flight statistics show total flights, flight, night and duty hours, cycles, and first and last flight, broken down by aircraft type, flight rules and more. Totals update on their own after every flight, edit or import. If something looks off, rebuild the statistics from the logbook settings.
 
-## Duty time: benchmarks only
+## Duty time
 
-On the duty tab, duty statistics show duty time, flight time and rest days over 24 hours, 7, 21, 28, 90 and 365 days, with a 365-day timeline. The “Duty Tracking” table is in English. Each total sits next to a fixed Canadian limit, taken from the 702 and 703 rules, with a color code.
+On the duty tab, duty statistics show duty time, flight time and rest days over 24 hours, 7, 21, 28, 90 and 365 days, with a 365-day timeline. The “Duty Tracking” table is in English. Each total sits next to its limit, with a color code, under the regulation the organization chooses: Transport Canada (CARs 702 and 703 to 705), FAA (Part 135, Subpart F, and Part 117) or EASA (Subpart FTL, and Subpart Q for air taxi). The Manager makes the same calculation as the PilotDuty app and produces PDF reports to send to Transport Canada or another authority.
 
-- Private flights are excluded from these limits.
+- Private flights are excluded from commercial operation limits.
 - A rest event logged in the logbook counts toward rest and can extend that day's duty limit.
 
 ## Initial times and import
@@ -152,6 +152,6 @@ A Chief Instructor and above records who trains whom by pairing a trainer and a 
 ## Good to know
 
 - No medical or competency expiry alert is sent: the countdown is visual only. The shield does not block bookings or assignments.
-- Duty statistics are benchmarks: no blocking, no warnings, and the limits cannot be changed. Regulatory duty calculations are done in the iPhone app, with the PilotDuty Pro personal subscription.
+- Duty statistics don't block bookings or assignments. Their calculation follows the regulation the organization chooses, the same as in the PilotDuty app.
 - Staff can view a pilot's logbook but cannot edit it.
 - A flight added without a fleet aircraft is classified as private, so it is excluded from duty limits.

@@ -1,13 +1,13 @@
 ---
 title: "Pilotes et temps de service"
-description: "Fiche pilote, médical et compétences, carnet de vol, création d'événements et de vols, statistiques et repères de temps de service."
+description: "Fiche pilote, médical et compétences, carnet de vol, création d'événements et de vols, statistiques et temps de service."
 order: 10
 translationKey: mgr-pilots
-updated: 2026-11-01
+updated: 2026-12-04
 draft: false
 ---
 
-Le module Pilotes regroupe le dossier de chaque membre : médical, compétences, carnet de vol, statistiques et repères de temps de service.
+Le module Pilotes regroupe le dossier de chaque membre : médical, compétences, carnet de vol, statistiques et temps de service.
 
 ## Qui peut le faire
 
@@ -129,11 +129,11 @@ Pour un vol isolé, « Ajouter un vol » de l'onglet « Vols » demande un aéro
 
 Onglet « Vols », « Statistiques de vol » : total des vols, heures de vol, de nuit et de service, cycles, premier et dernier vol, ventilés notamment par type d'aéronef et règle de vol. Les totaux se mettent à jour seuls après chaque vol, modification ou import. En cas d'écart, utilisez « Configuration du carnet », « Reconstruire les statistiques ».
 
-## Temps de service : des repères
+## Temps de service
 
-Onglet « Service », « Stats de service » : temps de service, temps de vol et jours de repos sur 24 heures, 7, 21, 28, 90 et 365 jours, avec une frise de 365 jours. Le tableau « Duty Tracking » est en anglais. Chaque total est affiché à côté d'une limite canadienne fixe, tirée des règles 702 et 703, avec un code couleur.
+Onglet « Service », « Stats de service » : temps de service, temps de vol et jours de repos sur 24 heures, 7, 21, 28, 90 et 365 jours, avec une frise de 365 jours. Le tableau « Duty Tracking » est en anglais. Chaque total est affiché à côté de sa limite, avec un code couleur, selon la réglementation choisie par l'organisation : Transports Canada (RAC 702 et 703 à 705), FAA (Part 135, sous-partie F, et Part 117) ou EASA (sous-partie FTL, et sous-partie Q pour le taxi aérien). Le Manager fait le même calcul que l'app PilotDuty et produit des rapports PDF à transmettre à Transports Canada ou à une autre autorité.
 
-- Les vols privés sont exclus de ces limites.
+- Les vols privés sont exclus des limites des opérations commerciales.
 - Un « Événement de repos » saisi au carnet compte dans les repos et peut prolonger la limite de service du jour.
 
 ## Temps initiaux et import
@@ -152,6 +152,6 @@ Un Instructeur en chef et plus note qui forme qui avec « Associer un formateur 
 ## À savoir
 
 - Aucune alerte d'échéance médicale ou de compétence n'est envoyée : le compte à rebours est visuel. Le bouclier ne bloque ni réservation ni affectation.
-- Les stats de service sont des repères : aucun blocage, aucun avertissement, et les limites ne se règlent pas. Le calcul selon la réglementation se fait dans l'app iPhone, avec l'abonnement personnel PilotDuty Pro.
+- Les stats de service ne bloquent ni réservation ni affectation. Leur calcul suit la réglementation choisie par l'organisation, le même que dans l'app PilotDuty.
 - Le personnel consulte le carnet d'un pilote sans pouvoir le corriger.
 - Un vol ajouté sans aéronef de la flotte est classé privé, donc exclu des limites de service.

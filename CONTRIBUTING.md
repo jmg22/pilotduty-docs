@@ -11,7 +11,7 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
   - que la boutique vend en ligne (comptoir seulement, sur activation) ;
   - que les mémos partent par SMS (courriel et notification seulement) ;
   - qu'une signature électronique est « conforme », « certifiée » ou « approuvée » par une autorité ;
-  - qu'il existe un essai gratuit, un rabais, PayPal, un « premier utilisateur gratuit » ou un « support prioritaire » ;
+  - qu'il existe un essai gratuit, PayPal ou un « support prioritaire ». Le « premier membre gratuit » du Manager et le rabais de l'organisation par membre abonné à l'app sont permis depuis le 1er décembre 2026 (décision de JMG) ;
   - que l'app permet de réserver (elle n'a aucune fonction de réservation) ;
   - Google Agenda par connexion (seuls les liens iCal sont acceptés), la connexion par lien ou par SMS, la double authentification.
 - Exception confirmée par JMG : la confirmation « safe » du suivi de vol est active.
@@ -23,18 +23,26 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
 - Paliers de l'app (décision JMG, décembre 2026) : Gratuit sans limite de vols, avec l'enregistrement par GPS, le démarrage du suivi par balise iBeacon et la liste des vols du carnet ; totaux, rapports et carte des trajets dans PilotDuty+, et compris pour les membres d'une organisation abonnée au Manager. Ne plus écrire de limite de 3 vols par mois, ni qu'un abonnement est demandé pour la balise.
 - Balise iBeacon (précision de JMG, 2026-12-02) : la balise détecte seulement la proximité de l'avion ; le suivi GPS démarre alors et détecte les phases du vol. Ne jamais écrire que l'app enregistre « par GPS ou par balise ».
 - Détection d'un vol (JMG, 2026-12-04) : le suivi d'un vol démarre seulement par la balise iBeacon de l'avion ou par une recharge configurée (iPad à bord qui charge au démarrage de l'avion), les deux réglées dans la fiche de l'avion et offertes dans la version gratuite. Les zones GPS servent au temps de service (travail, repos), jamais à détecter un vol. Ne jamais écrire qu'un aérodrome ou une « zone » démarre le suivi d'un vol.
-- Temps de service (JMG, 2026-12-04) : le Manager et l'app font le même calcul réglementaire (bibliothèque duty-core) : RAC 702 et 703 à 705, FAA Part 135 (sous-partie F) et Part 117, EASA (sous-parties FTL et Q), avec rapports PDF pour les autorités. Ne plus écrire « repères indicatifs ». Les absences ne se bloquent pas d'elles-mêmes au calendrier.
+- Temps de service (JMG, 2026-12-04) : le Manager et l'app font le même calcul réglementaire (bibliothèque duty-core) : RAC 702 et 703 à 705, FAA Part 135 (sous-partie F) et Part 117, EASA (sous-parties FTL et Q), avec rapports PDF pour les autorités. Ne plus écrire « repères indicatifs » ni « repères ». Ce n'est plus une bêta : ne jamais écrire « bêta », ni le réglage « Duty (Beta) » (il s'appelle « Duty ») (JMG, 4 décembre 2026). Les absences ne se bloquent pas d'elles-mêmes au calendrier.
 - Mode zombie (JMG, 2026-12-04) : en production, offert à tous. Un vol est détecté et reconstruit en brouillon, avec des heures estimées, même quand l'app a été fermée de force. Le score de confiance multi-sources (GPS, estimation mouvement + GPS, ADS-B pour les abonnés Pro) aussi.
 - Étapes du vol (JMG, 2026-12-04) : « départ, décollage, atterrissage, arrivée », jamais « hors cales / sur cales » ; « temps de vol » = flight time, « temps dans les airs » = air time.
 - Un point incertain ne s'écrit pas : il va dans les questions pour JMG.
 
 ## Vocabulaire
 
-- Dire **organisation**, jamais « école ».
+- **Organisation** est le mot général. « École de pilotage » (« flight school ») est permis seulement dans la liste des types d'organisations (location d'avions, taxi aérien et nolisement, travail aérien, vols touristiques, aéroclubs, groupes de propriétaires, écoles de pilotage), jamais seul : PilotDuty n'est pas un produit pour les écoles seulement (JMG, 4 décembre 2026).
 - L'app et le Manager partagent la même base : écrire « même base », « remonte », jamais « synchronisation ».
 - Forfaits pilote : Gratuit, PilotDuty+, PilotDuty Pro (App Store). Forfaits d'organisation : Growth, Unlimited (Stripe). Les deux familles sont distinctes.
 - Prix : en dollars américains, seulement sur la page Tarifs du site.
 - Slogan « Because Time Matters » : toujours en anglais.
+
+## Citation par les moteurs de recherche et les IA
+
+Décision de JMG du 4 décembre 2026 (audit SEO et IA). Les réponses de la FAQ et le début des guides sont repris tels quels par Google et par les assistants (ChatGPT, Claude, Perplexity, Gemini). Le site les publie aussi dans `/llms.txt` et `/llms-full.txt`.
+
+- Une réponse de la FAQ tient seule : sa première phrase répond à la question et nomme le sujet (« PilotDuty Manager est… », pas « C'est… » ni « Oui pour… »).
+- Écrire « l'app PilotDuty » ou « PilotDuty Manager » plutôt que « l'app » seul quand la phrase peut être citée hors de la page.
+- Un chiffre, un prix ou un règlement s'écrit en entier (« RAC 702 et 703 à 705 »), sans renvoyer à une autre page pour l'essentiel.
 
 ## Style
 
