@@ -8,7 +8,7 @@ Ces textes sont publics. Ils doivent décrire **ce que les produits font vraimen
 - Respecter les sections « À ne pas présenter comme disponible » des inventaires. En particulier, ne jamais écrire :
   - que la maintenance bloque une réservation, ou qu'une alerte d'échéance est envoyée (médical, compétences, inspections) ;
   - que les forfaits prépayés comptent des heures (c'est un crédit en argent) ;
-  - que la boutique vend en ligne (comptoir seulement, sur activation) ;
+  - que la Boutique du Manager vend en ligne (comptoir seulement, sur activation) ;
   - que les mémos partent par SMS (courriel et notification seulement) ;
   - qu'une signature électronique est « conforme », « certifiée » ou « approuvée » par une autorité ;
   - qu'il existe un essai gratuit, PayPal ou un « support prioritaire ». Le « premier membre gratuit » du Manager et le rabais de l'organisation par membre abonné à l'app sont permis depuis le 1er décembre 2026 (décision de JMG) ;
